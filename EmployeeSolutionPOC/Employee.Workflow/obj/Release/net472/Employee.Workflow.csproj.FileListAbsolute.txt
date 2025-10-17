@@ -1,0 +1,13 @@
+C:\Users\dell\source\repos\EmployeeSolutionPOC\Employee.Workflow\bin\Release\net472\Employee.Workflow.dll.config
+C:\Users\dell\source\repos\EmployeeSolutionPOC\Employee.Workflow\bin\Release\net472\Employee.Workflow.dll
+C:\Users\dell\source\repos\EmployeeSolutionPOC\Employee.Workflow\bin\Release\net472\Employee.Workflow.pdb
+C:\Users\dell\source\repos\EmployeeSolutionPOC\Employee.Workflow\bin\Release\net472\Employee.Models.dll
+C:\Users\dell\source\repos\EmployeeSolutionPOC\Employee.Workflow\bin\Release\net472\Employee.Models.pdb
+C:\Users\dell\source\repos\EmployeeSolutionPOC\Employee.Workflow\obj\Release\net472\Employee.Workflow.csproj.AssemblyReference.cache
+C:\Users\dell\source\repos\EmployeeSolutionPOC\Employee.Workflow\obj\Release\net472\Employee.Workflow.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\source\repos\EmployeeSolutionPOC\Employee.Workflow\obj\Release\net472\Employee.Workflow.AssemblyInfoInputs.cache
+C:\Users\dell\source\repos\EmployeeSolutionPOC\Employee.Workflow\obj\Release\net472\Employee.Workflow.AssemblyInfo.cs
+C:\Users\dell\source\repos\EmployeeSolutionPOC\Employee.Workflow\obj\Release\net472\Employee.Workflow.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\repos\EmployeeSolutionPOC\Employee.Workflow\obj\Release\net472\Employee.373ECB6C.Up2Date
+C:\Users\dell\source\repos\EmployeeSolutionPOC\Employee.Workflow\obj\Release\net472\Employee.Workflow.dll
+C:\Users\dell\source\repos\EmployeeSolutionPOC\Employee.Workflow\obj\Release\net472\Employee.Workflow.pdb

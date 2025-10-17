@@ -1,0 +1,6 @@
+C:\Users\dell\source\repos\EmployeeSolutionPOC\Employee.Models\bin\Release\Employee.Models.dll
+C:\Users\dell\source\repos\EmployeeSolutionPOC\Employee.Models\bin\Release\Employee.Models.pdb
+C:\Users\dell\source\repos\EmployeeSolutionPOC\Employee.Models\obj\Release\Employee.Models.csproj.AssemblyReference.cache
+C:\Users\dell\source\repos\EmployeeSolutionPOC\Employee.Models\obj\Release\Employee.Models.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\repos\EmployeeSolutionPOC\Employee.Models\obj\Release\Employee.Models.dll
+C:\Users\dell\source\repos\EmployeeSolutionPOC\Employee.Models\obj\Release\Employee.Models.pdb

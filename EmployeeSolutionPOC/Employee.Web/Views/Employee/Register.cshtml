@@ -1,0 +1,51 @@
+﻿@model Employee.Web.Models.EmployeeModel
+@{
+    ViewBag.Title = "Employee Registration";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<h2>Register Employee</h2>
+<form id="regForm" method="post">
+    <div>
+        @Html.LabelFor(m => m.Name)
+        @Html.TextBoxFor(m => m.Name, new { @class = "form-control" })
+        @Html.ValidationMessageFor(m => m.Name)
+    </div>
+    <div>
+        @Html.LabelFor(m => m.Email)
+        @Html.TextBoxFor(m => m.Email, new { @class = "form-control" })
+        @Html.ValidationMessageFor(m => m.Email)
+    </div>
+    <div>
+        @Html.LabelFor(m => m.Gender)
+        @Html.RadioButtonFor(m => m.Gender, "Male") Male
+        @Html.RadioButtonFor(m => m.Gender, "Female") Female
+        @Html.ValidationMessageFor(m => m.Gender)
+    </div>
+    <div>
+        @Html.LabelFor(m => m.DOB)
+        @Html.TextBoxFor(m => m.DOB, new { type = "date", @class = "form-control" })
+        @Html.ValidationMessageFor(m => m.DOB)
+    </div>
+    <div>
+        @Html.LabelFor(m => m.Role)
+        @Html.DropDownListFor(m => m.Role, new SelectList(new[] { "Admin", "User" }), "--Select Role--", new { @class = "form-control" })
+        @Html.ValidationMessageFor(m => m.Role)
+    </div>
+    <button type="submit" class="btn btn-primary">Register</button>
+</form>
+
+<script>$(function(){
+    $("#regForm").validate();
+});</script>
+@if (ViewBag.Message != null)
+{
+    <script>
+        showToast("Success", "@ViewBag.Message");
+    </script>
+}
+@if (ViewBag.Error != null)
+{
+    <script>
+        showToast("Error", "@ViewBag.Error");
+    </script>
+}

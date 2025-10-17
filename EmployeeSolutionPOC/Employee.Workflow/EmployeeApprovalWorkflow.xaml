@@ -1,0 +1,12 @@
+﻿<!-- <Activity xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" -->
+          <!-- xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" -->
+          <!-- xmlns:local="clr-namespace:Employee.Workflow"> -->
+		  
+<Activity x:Class="Employee.Workflow.ApproveEmployeeActivity"
+          xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities"
+          xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+          xmlns:models="clr-namespace:Employee.Models;assembly=Employee.Models">		  
+  <Sequence>
+    <local:ApproveEmployeeActivity EmployeeData="[employee]" />
+  </Sequence>
+</Activity>

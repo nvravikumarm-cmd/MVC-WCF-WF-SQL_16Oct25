@@ -1,0 +1,38 @@
+﻿@model List<Employee.Web.Models.EmployeeModel>
+@{
+    ViewBag.Title = "Welcome";
+    Layout = "~/Views/Shared/_EmpLayout.cshtml";
+}
+
+<h2>Welcome</h2>
+@if (Model != null && Model.Count > 0)
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Gender</th>
+                <th>DOB</th>
+                <th>Role</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var emp in Model)
+            {
+                <tr>
+                    <td>@emp.Name</td>
+                    <td>@emp.Email</td>
+                    <td>@emp.Gender</td>
+                    <td>@emp.DOB.ToShortDateString()</td>
+                    <td>@emp.Role</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <div class="alert alert-info">No employee data available.</div>
+}
+
